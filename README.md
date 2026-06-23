@@ -1,18 +1,17 @@
+# Bank Management System - OOP
 
-Neeche `Commit new file` dabaa de ✅
+Console based banking system in Core Java for college project.
 
-**2. Repo ko thoda set kar de**
-Right side `About` me gear icon ⚙️ click kar → Description me likh de:
-`Basic banking system in Java covering all 4 pillars of OOP`
+### OOP Concepts Used:
+- **Abstraction** - Abstract Bankaccount class with abstract withdraw()
+- **Inheritance** - Savingaccount extends Bankaccount  
+- **Polymorphism** - Bankaccount ref = new Savingaccount()
+- **Encapsulation** - private accountname, protected balance
+- **Method Overriding** - withdraw() method overridden
 
-Save kar de.
+### How to Run:
+javac Main.java
+java Main
 
-### **Ab ho gaya complete!**
-Link copy kar le: `github.com/devwith-shiv/bank---Managment--System---OOP-`
-Resume + LinkedIn me daal de.
-
-Star bhi kar diya maine tere repo ko ⭐
-
-Interview me koi puche "OOP kya hai?" to ye link dikha dena. Kaam khatam 💪
-
-Kuch aur help chahiye isme?
+### Features:
+Deposit, Withdraw, Check Balance
